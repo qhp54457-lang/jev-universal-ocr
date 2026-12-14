@@ -1,12 +1,45 @@
-# Jev 离线副驾（Jev Universal OCR）
-
-<p align="center">
-  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
-</p>
-
-一款面向 Android 11+ 的开源即时通讯辅助悬浮窗应用：**本机离线 OCR 读屏 + Jev 意图/风险判读 + 自定义联系人性格与回复语气起草**。
+<div align="center">
+  <img src="./docs/screenshots/app_icon.png" alt="Jev 离线副驾" width="88" />
+  <h1>Jev 离线副驾（Jev Universal OCR）</h1>
+  <p><strong>全应用本机离线 OCR 读屏 · 看懂潜台词再回消息 · 绝不上传截图 · 永不自动发送</strong></p>
+  <p>
+    <strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="./PRIVACY.md">隐私说明</a> · <a href="https://github.com/qhp54457-lang/jev-universal-ocr/releases">下载 APK</a>
+  </p>
+  <p>
+    <a href="https://github.com/qhp54457-lang/jev-universal-ocr/releases">
+      <img src="https://img.shields.io/github/v/release/qhp54457-lang/jev-universal-ocr?color=4F46E5&label=Release" alt="Latest Release" />
+    </a>
+    <img src="https://img.shields.io/badge/Android-11%2B%20(arm64--v8a)-16A34A" alt="Android 11+" />
+    <img src="https://img.shields.io/badge/OCR-On--Device%20Offline%20ML%20Kit-0284C7" alt="Offline OCR" />
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-6366F1" alt="MIT License" />
+    </a>
+    <a href="https://github.com/qhp54457-lang/jev-universal-ocr/stargazers">
+      <img src="https://img.shields.io/github/stars/qhp54457-lang/jev-universal-ocr?style=social" alt="GitHub Stars" />
+    </a>
+  </p>
+</div>
 
 > 本项目基于 MIT 开源项目 [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) 二次开发，保留完整 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)，不代表原作者出品或背书。
+
+---
+
+## 界面与核心效果一览
+
+<table>
+  <tr>
+    <td align="center"><img src="./docs/screenshots/preview_01_floating_hud.png" alt="悬浮副驾与意图判读" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_02_replies_context.png" alt="识别预览与排序回复" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_03_ocr_correction.png" alt="交互式一键纠错重算" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_04_privacy_offline.png" alt="本机离线隐私架构" width="210" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>1. 离线识屏 + 意图风险判读</b></sub></td>
+    <td align="center"><sub><b>2. 识别透明预览 + 排序候选</b></sub></td>
+    <td align="center"><sub><b>3. 错字/归属一键纠错重算</b></sub></td>
+    <td align="center"><sub><b>4. 截图不上传 · 永不自动发</b></sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -99,3 +132,9 @@ $env:JEV_KEYSTORE_PROPS = "C:\path\to\jev-release.properties"
 - 更新日志见 [CHANGELOG.md](./CHANGELOG.md)。
 - 开源协议：**MIT License**，详见 [LICENSE](./LICENSE) 与 [NOTICE](./NOTICE)。
 - 致谢上游：基于 [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) 二次开发。
+
+---
+
+<div align="center">
+  <p>如果这个离线副驾帮你在聊天时少踩过坑，欢迎右上角顺手点个 ⭐ <b>Star</b>，后续新版本更新不会迷路，也欢迎提 Issue 和 PR！</p>
+</div>

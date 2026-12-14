@@ -1,12 +1,45 @@
-# Jev Universal OCR (Jev 离线副驾)
-
-<p align="center">
-  <a href="./README.md">简体中文</a> · <strong>English</strong>
-</p>
-
-An open-source Android 11+ floating chat copilot combining **on-device offline OCR**, **Jev intent & risk judgment**, and **per-contact persona-aware reply drafting** — working across WeChat, QQ, Feishu, DingTalk, WhatsApp, Telegram, and any other Android messaging app.
+<div align="center">
+  <img src="./docs/screenshots/app_icon.png" alt="Jev Universal OCR" width="88" />
+  <h1>Jev Universal OCR (Jev 离线副驾)</h1>
+  <p><strong>On-Device Offline OCR Chat Copilot for Android 11+ · Screenshots Never Uploaded · Never Auto-Sends</strong></p>
+  <p>
+    <a href="./README.md">简体中文</a> · <strong>English</strong> · <a href="./PRIVACY.md#english-summary">Privacy Policy</a> · <a href="https://github.com/qhp54457-lang/jev-universal-ocr/releases">Download APK</a>
+  </p>
+  <p>
+    <a href="https://github.com/qhp54457-lang/jev-universal-ocr/releases">
+      <img src="https://img.shields.io/github/v/release/qhp54457-lang/jev-universal-ocr?color=4F46E5&label=Release" alt="Latest Release" />
+    </a>
+    <img src="https://img.shields.io/badge/Android-11%2B%20(arm64--v8a)-16A34A" alt="Android 11+" />
+    <img src="https://img.shields.io/badge/OCR-On--Device%20Offline%20ML%20Kit-0284C7" alt="Offline OCR" />
+    <a href="./LICENSE">
+      <img src="https://img.shields.io/badge/License-MIT-6366F1" alt="MIT License" />
+    </a>
+    <a href="https://github.com/qhp54457-lang/jev-universal-ocr/stargazers">
+      <img src="https://img.shields.io/github/stars/qhp54457-lang/jev-universal-ocr?style=social" alt="GitHub Stars" />
+    </a>
+  </p>
+</div>
 
 > Derivative work based on the MIT-licensed project [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis). Full [LICENSE](./LICENSE) and [NOTICE](./NOTICE) are preserved. This fork is independent and not endorsed by the original authors.
+
+---
+
+## Preview & Architecture
+
+<table>
+  <tr>
+    <td align="center"><img src="./docs/screenshots/preview_01_floating_hud.png" alt="Floating Copilot & Intent Judgment" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_02_replies_context.png" alt="Transparent Preview & Ranked Replies" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_03_ocr_correction.png" alt="1-Tap Interactive OCR Correction" width="210" /></td>
+    <td align="center"><img src="./docs/screenshots/preview_04_privacy_offline.png" alt="On-Device Offline Privacy Architecture" width="210" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>1. Offline OCR & Intent Judgment</b></sub></td>
+    <td align="center"><sub><b>2. Live Preview & Ranked Replies</b></sub></td>
+    <td align="center"><sub><b>3. 1-Tap Manual OCR Correction</b></sub></td>
+    <td align="center"><sub><b>4. Zero Upload & Never Auto-Sends</b></sub></td>
+  </tr>
+</table>
 
 ---
 
@@ -30,7 +63,7 @@ An open-source Android 11+ floating chat copilot combining **on-device offline O
 
 ## Privacy & Security Guarantees
 
-See [PRIVACY.md](./PRIVACY.md) for full details:
+See [PRIVACY.md](./PRIVACY.md#english-summary) for full details:
 
 1. **Screenshots Never Leave Your Device**: Captured bitmaps are processed strictly in RAM by bundled offline ML Kit models and immediately recycled (`bmp.recycle()`). No images are saved to disk or uploaded.
 2. **HTTPS-Only Direct Connections**: `AndroidManifest.xml` sets `usesCleartextTraffic="false"` and `allowBackup="false"`, and `HttpJson` enforces `https://` in code. Text is sent directly only to the API endpoints you configure — zero author servers or relay backends.
@@ -99,3 +132,9 @@ The signed APK is output to `app/build/outputs/apk/release/app-release.apk`.
 - Changelog: [CHANGELOG.md](./CHANGELOG.md)
 - License: **MIT License** — see [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
 - Upstream credit: Based on [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis).
+
+---
+
+<div align="center">
+  <p>If this offline copilot helps you navigate tricky chats with privacy intact, consider giving it a ⭐ <b>Star</b> to follow future releases — Issues and PRs are always welcome!</p>
+</div>
